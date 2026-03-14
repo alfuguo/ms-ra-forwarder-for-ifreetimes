@@ -1,0 +1,15 @@
+{
+    "compilerOptions": {
+        "moduleResolution": "node",
+        "module": "commonjs",
+        "target": "es2021",
+        "declaration": true,
+        "outDir": "dist",
+        "sourceMap": true
+    },
+    "typedocOptions": {
+        "entryPoints": ["src/app.ts"],
+        "out": "docs",
+        "excludePrivate": true
+    }
+}
